@@ -1,0 +1,222 @@
+{
+  "heading": "Dollar and Cents",
+  "topics": [
+    {
+      "heading": "Dollar and Cents",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "How much is this?<br><img width='50%' src='./assests/images/1.png'>",
+    "options": [
+      { "text": "$2" },
+      { "text": "$3" },
+      { "text": "$4" },
+      { "text": "$5" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "How much is this?<br><img width='80%' src='./assests/images/2.png'>",
+    "options": [
+      { "text": "$5" },
+      { "text": "$8" },
+      { "text": "$10" },
+      { "text": "$12" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "How much is this?<br><img width='80%' src='./assests/images/3.png'>",
+    "options": [
+      { "text": "$10" },
+      { "text": "$15" },
+      { "text": "$20" },
+      { "text": "$25" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": "How much is this?<br><img width='80%' src='./assests/images/4.png'>",
+    "options": [
+      { "text": "$5" },
+      { "text": "$10" },
+      { "text": "$15" },
+      { "text": "$20" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "How much is this?<br><img width='80%' src='./assests/images/5.png'>",
+    "options": [
+      { "text": "$15" },
+      { "text": "$10" },
+      { "text": "$20" },
+      { "text": "$25" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "How much is this?<br><img width='50%' src='./assests/images/6.png'>",
+    "options": [
+      { "text": "200¢" },
+      { "text": "2000¢" },
+      { "text": "$2" },
+      { "text": "$200" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "How much is this?<br><img width='70%' src='./assests/images/7.png'>",
+    "options": [
+      { "text": "$10" },
+      { "text": "$15" },
+      { "text": "$20" },
+      { "text": "$25" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "How much is this?<br><img width='60%' src='./assests/images/8.png'>",
+    "options": [
+      { "text": "$5" },
+      { "text": "$50" },
+      { "text": "$25" },
+      { "text": "$100" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "How much is this?<br><img width='40%' src='./assests/images/9.png'>",
+    "options": [
+      { "text": "$100" },
+      { "text": "$50" },
+      { "text": "$10" },
+      { "text": "$80" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": "How much is this?<br><img width='70%' src='./assests/images/10.png'>",
+    "options": [
+      { "text": "$15" },
+      { "text": "$20" },
+      { "text": "$25" },
+      { "text": "$30" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": "Emma has $3. How many cents?",
+    "options": [
+      { "text": "300¢" },
+      { "text": "3000¢" },
+      { "text": "30¢" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": "Noah has 500¢. How many dollars?",
+    "options": [
+      { "text": "$5" },
+      { "text": "$0.50" },
+      { "text": "$50" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Lucas has 900¢. His friend gives him 200¢. Total?",
+    "options": [
+      { "text": "$11" },
+      { "text": "$13" },
+      { "text": "$7" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "A book costs 1600¢. In dollars?",
+    "options": [
+      { "text": "$1600" },
+      { "text": "$1.60" },
+      { "text": "$16" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "Ella has $6. She spends 100¢. Left?",
+    "options": [
+      { "text": "$5" },
+      { "text": "$6" },
+      { "text": "$7" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": "Mia has $3 and $6. Total in cents.",
+    "options": [
+      { "text": "500¢" },
+      { "text": "900¢" },
+      { "text": "600¢" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": "Liam has $13. He gives 200¢. How much does he have now?",
+    "options": [
+      { "text": "900¢" },
+      { "text": "1000¢" },
+      { "text": "1100¢" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": "Ava buys a sandwich for 900¢. What is the amount in dollars?",
+    "options": [
+      { "text": "$9000" },
+      { "text": "$90" },
+      { "text": "$9" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "Jack has $3, $6 and $5. How much does he have?",
+    "options": [
+      { "text": "1200¢" },
+      { "text": "1300¢" },
+      { "text": "1400¢" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "Olivia has 600¢. She needs 100¢. How much more?",
+    "options": [
+      { "text": "200¢" },
+      { "text": "400¢" },
+      { "text": "500¢" }
+    ],
+    "answer": 1
+  }
+]
+
+      
+    }
+  ]
+}
